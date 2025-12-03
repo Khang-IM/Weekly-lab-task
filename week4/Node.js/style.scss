@@ -1,0 +1,9 @@
+$myColor: blue;
+
+.a{
+    .nested{
+        .selector{
+            color: $myColor;
+        }
+    }
+}
